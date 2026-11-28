@@ -16,15 +16,15 @@
 </p>
 
 <p align="center">
-  <img src="assets/11.jpg" width="30%">
-  <img src="assets/12.jpg" width="30%">
-  <img src="assets/13.jpg" width="30%"><br>
-  <img src="assets/14.jpg" width="30%">
-  <img src="assets/15.jpg" width="30%">
-  <img src="assets/16.jpg" width="30%"><br>
-  <img src="assets/17.jpg" width="30%">
-  <img src="assets/18.jpg" width="30%">
-  <img src="assets/19.jpg" width="30%">
+  <img src="assets/1.png" width="30%">
+  <img src="assets/2.png" width="30%">
+  <img src="assets/3.png" width="30%"><br>
+  <img src="assets/4.png" width="30%">
+  <img src="assets/5.png" width="30%">
+  <img src="assets/6.png" width="30%"><br>
+  <img src="assets/7.png" width="30%">
+  <img src="assets/8.png" width="30%">
+  <img src="assets/9.png" width="30%">
 </p>
 
 ## **Special thanks to:**

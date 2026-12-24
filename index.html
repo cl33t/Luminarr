@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Luminarr — Mobile Web IDE</title>
+    <meta name="description" content="Luminarr is a code editor and live-preview environment for web development on Android. Documentation, screenshots, and details are maintained on GitHub.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -14,6 +15,7 @@
 </head>
 <body>
     <canvas id="bgCanvas" class="bg-canvas"></canvas>
+
     <header>
         <div class="container header-container">
             <a href="#" class="logo">
@@ -24,7 +26,7 @@
             </a>
             <nav>
                 <ul>
-                    <li><a href="#features">Features</a></li>
+                    <li><a href="https://github.com/cl33t/Luminarr" target="_blank" rel="noopener noreferrer">GitHub</a></li>
                     <li><a href="#download">Download</a></li>
                 </ul>
             </nav>
@@ -40,10 +42,11 @@
             </button>
         </div>
     </header>
+
     <div class="menu-overlay" id="menuOverlay"></div>
     <div class="mobile-menu" id="mobileMenu">
         <ul>
-            <li><a href="#features">Features</a></li>
+            <li><a href="https://github.com/cl33t/Luminarr" target="_blank" rel="noopener noreferrer">GitHub</a></li>
             <li><a href="#download">Download</a></li>
         </ul>
         <div class="theme-segmented" id="mobileThemeSegmented" style="margin-top: 2rem; width: 100%;">
@@ -52,57 +55,42 @@
             <button data-theme="morph">Morph</button>
         </div>
     </div>
-    <div class="screenshot-modal" id="screenshotModal">
-        <div class="screenshot-modal-content">
-            <div class="screenshot-modal-header">
-                <div class="screenshot-modal-title" id="screenshotModalTitle">Preview</div>
-                <button class="screenshot-modal-close" id="closeScreenshotModal">
-                    <i class="fas fa-times"></i>
-                </button>
-            </div>
-            <div class="screenshot-modal-body">
-                <img id="screenshotModalImage" src="" alt="Screenshot">
-            </div>
-        </div>
-    </div>
+
     <section class="hero">
         <div class="container">
             <div class="hero-content">
                 <div class="hero-label">Android Web IDE</div>
                 <h1>Build websites<br>on your <span class="accent">phone</span></h1>
-                <p class="slogan">Luminarr is a full-featured mobile development environment with live preview, Git integration, and intelligent tooling.</p>
-                <a href="#download" class="cta-button">
-                    <i class="fas fa-arrow-down"></i>
-                    Get the App
-                </a>
+                <p class="slogan">Code editor and live-preview environment for web development on Android. Screenshots, full feature list, and up-to-date details live in the GitHub repository.</p>
+                <div class="store-buttons">
+                    <a href="https://github.com/cl33t/Luminarr" class="cta-button" target="_blank" rel="noopener noreferrer">
+                        <i class="fab fa-github"></i>
+                        Open Repository
+                    </a>
+                    <a href="https://play.google.com/store/apps/details?id=dev.luminarr" class="store-button" target="_blank" rel="noopener noreferrer">
+                        <i class="fab fa-google-play"></i>
+                        Google Play
+                    </a>
+                </div>
             </div>
         </div>
     </section>
-    <section class="features" id="features">
-        <div class="container">
-            <div class="section-header">
-                <div class="section-label">Capabilities</div>
-                <h2 class="section-title">What it does</h2>
-            </div>
-            <div class="features-grid" id="featuresGrid">
-            </div>
-        </div>
-    </section>
+
     <section class="download" id="download">
         <div class="container">
             <div class="download-grid">
                 <div class="download-info">
                     <div class="section-label">Distribution</div>
                     <h2>Get Luminarr</h2>
-                    <p>Available exclusively for Android. Choose your preferred distribution channel.</p>
+                    <p>Available for Android 13+. For documentation, supported features, and screenshots, visit the repository.</p>
                     <div class="requirements">
                         <div class="requirement-item">
                             <i class="fab fa-android"></i>
                             <span>Android 13 or higher</span>
                         </div>
                         <div class="requirement-item">
-                            <i class="fas fa-microchip"></i>
-                            <span>ARM64 architecture recommended</span>
+                            <i class="fab fa-github"></i>
+                            <span><a href="https://github.com/cl33t/Luminarr" target="_blank" rel="noopener noreferrer" style="color: inherit; text-decoration: underline;">github.com/cl33t/Luminarr</a></span>
                         </div>
                     </div>
                     <div class="store-buttons">
@@ -123,16 +111,16 @@
                         <div class="terminal-dot"></div>
                     </div>
                     <div class="terminal-line">
-                        <span class="prompt">$</span><span class="command">luminarr --version</span>
+                        <span class="prompt">$</span><span class="command">luminarr --info</span>
                     </div>
                     <div class="terminal-line">
-                        <span id="appVersion" style="color: var(--accent);">...</span>
+                        <span style="color: var(--accent);">docs moved to repository</span>
                     </div>
                     <div class="terminal-line" style="margin-top: 1rem;">
-                        <span class="prompt">$</span><span class="command">luminarr --features</span>
+                        <span class="prompt">$</span><span class="command">open https://github.com/cl33t/Luminarr</span>
                     </div>
                     <div class="terminal-line">
-                        <span id="featuresList">[...]</span>
+                        <span>→ README.md, screenshots, features</span>
                     </div>
                     <div class="terminal-line" style="margin-top: 1rem;">
                         <span class="prompt">$</span><span class="command">_</span><span class="cursor-blink">█</span>
@@ -141,17 +129,20 @@
             </div>
         </div>
     </section>
+
     <footer>
         <div class="container">
             <div class="footer-content">
                 <div>&copy; 2026 Luminarr</div>
                 <div class="footer-links">
-                    <a href="#features">Features</a>
-                    <a href="#download">Download</a>
+                    <a href="https://github.com/cl33t/Luminarr" target="_blank" rel="noopener noreferrer">GitHub</a>
+                    <a href="https://play.google.com/store/apps/details?id=dev.luminarr" target="_blank" rel="noopener noreferrer">Google Play</a>
+                    <a href="https://www.rustore.ru/catalog/app/dev.luminarr" target="_blank" rel="noopener noreferrer">RuStore</a>
                 </div>
             </div>
         </div>
     </footer>
+
     <script src="script.js"></script>
 </body>
 </html>

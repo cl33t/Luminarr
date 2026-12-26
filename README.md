@@ -7,10 +7,12 @@
 </p>
 
 <p align="center">
-  <a href="https://img.shields.io/badge/Android-13%2B-81e143?style=for-the-badge&logo=android&logoColor=0c1406"><img src="https://img.shields.io/badge/Android-13%2B-81e143?style=for-the-badge&logo=android&logoColor=0c1406" alt="Android 13+"></a>
-  <a href="https://img.shields.io/badge/Web-HTML%20%7C%20CSS%20%7C%20JS%20%7C%20MD-81e143?style=for-the-badge&logo=html5&logoColor=0c1406"><img src="https://img.shields.io/badge/Web-HTML%20%7C%20CSS%20%7C%20JS%20%7C%20MD-81e143?style=for-the-badge&logo=html5&logoColor=0c1406" alt="HTML, CSS, JS, Markdown"></a>
-  <a href="https://img.shields.io/badge/Git-Built--in-81e143?style=for-the-badge&logo=git&logoColor=0c1406"><img src="https://img.shields.io/badge/Git-Built--in-81e143?style=for-the-badge&logo=git&logoColor=0c1406" alt="Built-in Git"></a>
+  <a href="https://img.shields.io/badge/Android-13%2B-81e143?style=for-the-badge&logo=android&logoColor=ffffff"><img src="https://img.shields.io/badge/Android-13%2B-81e143?style=for-the-badge&logo=android&logoColor=ffffff" alt="Android 13+"></a>
+  <a href="https://img.shields.io/badge/Web-HTML%20%7C%20CSS%20%7C%20JS%20%7C%20MD-81e143?style=for-the-badge&logo=html5&logoColor=ffffff"><img src="https://img.shields.io/badge/Web-HTML%20%7C%20CSS%20%7C%20JS%20%7C%20MD-81e143?style=for-the-badge&logo=html5&logoColor=ffffff" alt="HTML, CSS, JS, Markdown"></a>
+  <a href="https://img.shields.io/badge/Git-Built--in-81e143?style=for-the-badge&logo=git&logoColor=ffffff"><img src="https://img.shields.io/badge/Git-Built--in-81e143?style=for-the-badge&logo=git&logoColor=ffffff" alt="Built-in Git"></a>
+  <a href="https://play.google.com/apps/testing/dev.luminarr"><img src="https://img.shields.io/badge/Beta-Join%20Testing-81e143?style=for-the-badge&logo=googleplay&logoColor=ffffff" alt="Join Beta Testing"></a>
 </p>
+
 
 <p align="center">
   <img src="assets/1.png" width="30%">
@@ -28,7 +30,11 @@
 
 Luminarr is an Android app for writing, managing, and previewing HTML, CSS, JavaScript, and Markdown projects on a phone or tablet.
 
-[<img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get it on Google Play" height="58">](https://play.google.com/store/apps/details?id=dev.luminarr)
+<p>
+  <a href="https://play.google.com/store/apps/details?id=dev.luminarr">
+    <img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get it on Google Play" height="58">
+  </a>
+</p>
 
 | **Platform** | Android 13+ (phones and tablets) |
 | :--- | :--- |
@@ -68,6 +74,7 @@ Luminarr is an Android app for writing, managing, and previewing HTML, CSS, Java
 - Viewport switcher: Mobile / Tablet / Desktop
 
 ### Keyboard shortcuts
+
 | Shortcut | Action |
 |---|---|
 | `Ctrl+S` | Save current file |

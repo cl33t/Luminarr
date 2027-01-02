@@ -2,11 +2,8 @@
   <img src="assets/10.png" alt="Luminarr" width="320">
 </p>
 
-<h1 align="center">Build websites on your phone</h1>
-
 <p align="center">
   Edit HTML, CSS, and JavaScript, preview your changes, and commit with Git.<br>
-  Luminarr runs on phones and tablets with Android 13 or later.
 </p>
 
 <p align="center">
@@ -41,8 +38,6 @@
 </details>
 
 ## Features
-
-Luminarr supports HTML, CSS, JavaScript, and Markdown. Each build uses its build date (`yyMMdd`) as the version name.
 
 ### Projects and files
 - Create new projects, open existing ones, or clone a Git repository into the workspace

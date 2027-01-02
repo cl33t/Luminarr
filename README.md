@@ -106,3 +106,10 @@
 ## Special thanks to
 - [XedoxDev](https://github.com/XedoxDev) for treeview base and color picker
 - [Rosemoe](https://github.com/Rosemoe) for SoraEditor
+
+> [!NOTE]
+> **Stable and beta releases**
+>
+> To get the latest fixes and try new features first, [join the Luminarr beta on Google Play](https://play.google.com/apps/testing/dev.luminarr). We develop, refine, and test new features in beta builds. Some stay disabled in stable releases until they’re ready for everyday use.
+>
+> For the most up-to-date list of working features, see [Features](#features) above. We update this list more often than the screenshots or the app description on Google Play.

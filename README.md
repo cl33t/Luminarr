@@ -58,7 +58,7 @@
 - Code formatting with options for empty lines, line breaks, and whitespace
 - Built-in snippets: HTML5 boilerplate, CSS Flexbox center, JS arrow function, Fetch API, async / await, Markdown table
 - Color picker (RGB / HEX)
-- Problems & Diagnostics: syntax warnings and TODO comments in one panel
+- Problems & Diagnostics: syntax warnings and TODO comments in one panel (not done yet)
 - Reload files changed outside the editor when you return to the app
 
 ### Preview and run

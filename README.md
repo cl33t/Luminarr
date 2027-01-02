@@ -1,47 +1,52 @@
 <p align="center">
-  <img src="assets/10.png" alt="Luminarr">
+  <img src="assets/10.png" alt="Luminarr" width="320">
+</p>
+
+<h1 align="center">Build websites on your phone</h1>
+
+<p align="center">
+  Edit HTML, CSS, and JavaScript, preview your changes, and commit with Git.<br>
+  Luminarr runs on phones and tablets with Android 13 or later.
 </p>
 
 <p align="center">
-  Code editor and live-preview environment for web development on Android.
+  <a href="https://play.google.com/store/apps/details?id=dev.luminarr"><img src="https://img.shields.io/badge/Google%20Play-81e143?style=for-the-badge&logo=googleplay&logoColor=151515" alt="Get Luminarr on Google Play"></a>
+  <a href="https://www.rustore.ru/catalog/app/dev.luminarr"><img src="https://img.shields.io/badge/RuStore-81e143?style=for-the-badge" alt="Get Luminarr on RuStore"></a>
 </p>
 
 <p align="center">
-  <a href="https://img.shields.io/badge/Android-13%2B-81e143?style=for-the-badge&logo=android&logoColor=ffffff"><img src="https://img.shields.io/badge/Android-13%2B-81e143?style=for-the-badge&logo=android&logoColor=ffffff" alt="Android 13+"></a>
-  <a href="https://img.shields.io/badge/Web-HTML%20%7C%20CSS%20%7C%20JS%20%7C%20MD-81e143?style=for-the-badge&logo=html5&logoColor=ffffff"><img src="https://img.shields.io/badge/Web-HTML%20%7C%20CSS%20%7C%20JS%20%7C%20MD-81e143?style=for-the-badge&logo=html5&logoColor=ffffff" alt="HTML, CSS, JS, Markdown"></a>
-  <a href="https://img.shields.io/badge/Git-Built--in-81e143?style=for-the-badge&logo=git&logoColor=ffffff"><img src="https://img.shields.io/badge/Git-Built--in-81e143?style=for-the-badge&logo=git&logoColor=ffffff" alt="Built-in Git"></a>
-  <a href="https://play.google.com/apps/testing/dev.luminarr"><img src="https://img.shields.io/badge/Beta-Join%20Testing-81e143?style=for-the-badge&logo=googleplay&logoColor=ffffff" alt="Join Beta Testing"></a>
+  <a href="https://play.google.com/apps/testing/dev.luminarr">Join the Google Play beta</a>
 </p>
 
+## Edit, preview, commit
 
 <p align="center">
-  <img src="assets/1.png" width="30%">
-  <img src="assets/2.png" width="30%">
-  <img src="assets/3.png" width="30%"><br>
-  <img src="assets/4.png" width="30%">
-  <img src="assets/5.png" width="30%">
-  <img src="assets/6.png" width="30%"><br>
-  <img src="assets/7.png" width="30%">
-  <img src="assets/8.png" width="30%">
-  <img src="assets/9.png" width="30%">
+  <img src="assets/4.png" width="30%" alt="Editing index.html with search and replace open">
+  <img src="assets/6.png" width="30%" alt="Previewing the Luminarr website with developer tools open">
+  <img src="assets/8.png" width="30%" alt="Browsing the Git commit graph and history">
 </p>
 
-## About
+1. **Edit.** Create a project or clone a Git repository. Open `index.html`, type `ul>li*3`, and press Tab to expand it into a list with three items.
+2. **Preview.** Select **Run Project** to see the page. Switch between mobile, tablet, and desktop layouts without leaving Luminarr.
+3. **Commit.** Open **Git Manager**, review the changed files, and commit your work. Browse the history to see how the project evolved.
 
-Luminarr is an Android app for writing, managing, and previewing HTML, CSS, JavaScript, and Markdown projects on a phone or tablet.
+<details>
+<summary>More screenshots: projects, tools, and settings</summary>
 
-<p>
-  <a href="https://play.google.com/store/apps/details?id=dev.luminarr">
-    <img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get it on Google Play" height="58">
-  </a>
+<p align="center">
+  <img src="assets/1.png" width="30%" alt="Project list">
+  <img src="assets/2.png" width="30%" alt="Project file tree">
+  <img src="assets/3.png" width="30%" alt="Command palette"><br>
+  <img src="assets/5.png" width="30%" alt="Editor font and layout settings">
+  <img src="assets/7.png" width="30%" alt="Git Manager with push, pull, and commit controls">
+  <img src="assets/9.png" width="30%" alt="Editing a Markdown README in the dark theme">
 </p>
 
-| **Platform** | Android 13+ (phones and tablets) |
-| :--- | :--- |
-| **Formats** | HTML, CSS, JavaScript, Markdown |
-| **Version name** | Build date in `yyMMdd` format |
+</details>
 
 ## Features
+
+Luminarr supports HTML, CSS, JavaScript, and Markdown. Each build uses its build date (`yyMMdd`) as the version name.
 
 ### Projects and files
 - Create new projects, open existing ones, or clone a Git repository into the workspace
@@ -88,7 +93,7 @@ Luminarr is an Android app for writing, managing, and previewing HTML, CSS, Java
 ### Git
 - Clone repositories
 - Git Manager with repository status and commit history
-- Git credentials in settings: username, email, and personal access
+- Set your Git username, email, and personal access token in Settings
 
 ### Tools
 - Command palette for quick access to actions (run project, find in project, quick open, format code, close tabs, Git manager, color picker, settings)

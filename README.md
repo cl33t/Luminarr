@@ -10,19 +10,15 @@
 </p>
 
 <p align="center">
-  <a href="https://play.google.com/store/apps/details?id=dev.luminarr"><img src="https://img.shields.io/badge/Google%20Play-81e143?style=for-the-badge&logo=googleplay&logoColor=151515" alt="Get Luminarr on Google Play"></a>
-  <a href="https://www.rustore.ru/catalog/app/dev.luminarr"><img src="https://img.shields.io/badge/RuStore-81e143?style=for-the-badge" alt="Get Luminarr on RuStore"></a>
-</p>
-
-<p align="center">
-  <a href="https://play.google.com/apps/testing/dev.luminarr">Join the Google Play beta</a>
+  <a href="https://play.google.com/store/apps/details?id=dev.luminarr"><img src="assets/badges/google-play.svg" alt="Get Luminarr on Google Play"></a>
+  <a href="https://play.google.com/apps/testing/dev.luminarr"><img src="assets/badges/beta.svg" alt="Join the Google Play beta"></a>
 </p>
 
 ## Edit, preview, commit
 
 <p align="center">
   <img src="assets/4.png" width="30%" alt="Editing index.html with search and replace open">
-  <img src="assets/6.png" width="30%" alt="Previewing the Luminarr website with developer tools open">
+  <img src="assets/6.png" width="30%" alt="Previewing the Luminarr website inside the app">
   <img src="assets/8.png" width="30%" alt="Browsing the Git commit graph and history">
 </p>
 
@@ -65,16 +61,15 @@ Luminarr supports HTML, CSS, JavaScript, and Markdown. Each build uses its build
 - Undo / redo
 - Search and replace with match case, regex, and *Replace all*
 - Code formatting with options for empty lines, line breaks, and whitespace
-- Built-in snippets: HTML5 boilerplate, CSS Flexbox center, JS arrow function, Fetch API, async / await, `console.log`, Markdown table
+- Built-in snippets: HTML5 boilerplate, CSS Flexbox center, JS arrow function, Fetch API, async / await, Markdown table
 - Color picker (RGB / HEX)
 - Problems & Diagnostics: syntax warnings and TODO comments in one panel
-- Automatic reload of files modified externally (e.g. from terminal or Git) on resume
+- Reload files changed outside the editor when you return to the app
 
 ### Preview and run
 - **Run Project** previews HTML and Markdown projects inside the app
 - Live reload refreshes HTML previews when project files change
 - Dedicated Markdown preview
-- Built-in console for the previewed page
 - Browser controls: back, forward, refresh
 - Viewport switcher: Mobile / Tablet / Desktop
 
@@ -97,7 +92,6 @@ Luminarr supports HTML, CSS, JavaScript, and Markdown. Each build uses its build
 
 ### Tools
 - Command palette for quick access to actions (run project, find in project, quick open, format code, close tabs, Git manager, color picker, settings)
-- Task Runner for npm and build scripts
 
 ### Personalization
 - Light, dark, and system app themes
